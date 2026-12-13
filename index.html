@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jay Patel portfolio</title>
+<meta name="description" content="Jay Patel — Python & AI builder in Ahmedabad. LLM integrations, agents, Django apps and Odoo Discuss & Live Chat. Available for freelance and full-time work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;600;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Message Overload: zine collage x chat app. One paper palette in both themes. */
+:root{color-scheme:light;--paper:#F4EDE0;--ink:#111;--red:#FF3B1F;--blue:#2F3BFF;--lime:#C6FF00;--pink:#FF7AC6;--card:#fffaf0;--mut:#4a4540;
+--d:'Anton',Impact,'Arial Narrow',sans-serif;--s:'Instrument Serif',Georgia,serif;--m:'JetBrains Mono',ui-monospace,Menlo,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 'Archivo',system-ui,sans-serif;overflow-x:clip;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}img,svg{max-width:100%}
+.band{padding-block:clamp(48px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto;position:relative}
+h2{font:400 clamp(52px,9vw,120px)/.88 var(--d);margin:0 0 .35em;text-transform:uppercase;letter-spacing:.01em}
+.serif{font-family:var(--s);font-style:italic}
+code,.mono{font-family:var(--m)}
+.btn{display:inline-flex;align-items:center;gap:.5em;min-height:48px;padding:.7em 1.3em;border:3px solid var(--ink);border-radius:999px;background:var(--ink);color:var(--paper);font:800 16px/1 'Archivo',sans-serif;text-decoration:none;cursor:pointer;box-shadow:5px 5px 0 var(--red);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--red)}
+.btn.alt{background:var(--lime);color:var(--ink);box-shadow:5px 5px 0 var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.tape{position:absolute;width:110px;height:30px;background:rgba(255,230,120,.75);box-shadow:0 1px 2px rgba(0,0,0,.15);z-index:3}
+.calm .deco{display:none!important}
+.calm .tilt{transform:none!important}
+.calm *{animation:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<style>
+nav.top{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);background:var(--ink);color:var(--paper)}
+.mono-logo{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--red);color:var(--paper);font:400 22px/1 var(--d);text-decoration:none;flex:none;border:2px solid var(--paper)}
+nav.top .links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav.top .links a{flex:none;padding:10px 12px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px}
+nav.top .links a:hover{background:var(--lime);color:var(--ink)}
+#calm{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:2px solid var(--paper);background:transparent;color:var(--paper);font:600 14px 'Archivo',sans-serif;cursor:pointer}
+#calm[aria-pressed=true]{background:var(--paper);color:var(--ink)}
+@media(max-width:720px){nav.top .links a:nth-child(n+4){display:none}}
+</style>
+<nav class="top" aria-label="Main">
+  <a class="mono-logo" href="#top" aria-label="Jay Patel, back to top">JP</a>
+  <div class="links">
+    <a href="#about">About</a><a href="#career">Career</a><a href="#work">Projects</a><a href="#receipts">Receipts</a><a href="#stack">Stack</a><a href="#contact">Contact</a>
+  </div>
+  <button id="calm" aria-pressed="false" title="Turn off motion and collage for a plain, readable view">Calm mode</button>
+</nav>
+
+<!-- TICKER -->
+<style>
+.ticker{background:var(--lime);border-block:3px solid var(--ink);overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-flex;gap:28px;padding:10px 0;font:400 22px/1 var(--d);text-transform:uppercase;animation:tick 38s linear infinite}
+.ticker span{display:inline-flex;gap:28px}.ticker b{color:var(--red);font-weight:400}
+@keyframes tick{to{transform:translateX(-50%)}}
+.calm .ticker div{white-space:normal;flex-wrap:wrap;padding-inline:16px}
+.calm .ticker span+span{display:none}
+</style>
+<div class="ticker" aria-label="Highlights"><div>
+  <span>Available for freelance + full-time <b>✦</b> Python <b>✦</b> Django REST <b>✦</b> Odoo Discuss &amp; Live Chat <b>✦</b> LLM agents <b>✦</b> Gemini <b>✦</b> Celery + Redis <b>✦</b> Ahmedabad → worldwide <b>✦</b></span>
+  <span aria-hidden="true">Available for freelance + full-time <b>✦</b> Python <b>✦</b> Django REST <b>✦</b> Odoo Discuss &amp; Live Chat <b>✦</b> LLM agents <b>✦</b> Gemini <b>✦</b> Celery + Redis <b>✦</b> Ahmedabad → worldwide <b>✦</b></span>
+</div></div>
+
+<!-- HERO -->
+<style>
+.hero{position:relative;overflow:hidden;padding-top:clamp(36px,5vw,72px)}
+.hero::before{content:"";position:absolute;right:-12vw;top:-8vw;width:62vw;height:62vw;border-radius:50%;background:radial-gradient(var(--pink) 28%,transparent 31%) 0 0/14px 14px;opacity:.55;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:2}
+.hero h1{font:400 clamp(92px,17vw,232px)/.82 var(--d);margin:.08em 0 .12em;text-transform:uppercase}
+.hero h1 span{display:block}
+.hero h1 .o{color:var(--paper);-webkit-text-stroke:3px var(--ink);text-shadow:8px 8px 0 var(--blue)}
+.role{display:inline-block;background:var(--blue);color:#fff;font:800 clamp(18px,2.2vw,24px)/1 'Archivo',sans-serif;padding:.45em .7em;transform:rotate(-2deg)}
+.lede{font-size:clamp(22px,2.6vw,32px);line-height:1.15;max-width:22ch;margin:.5em 0 1em}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.win{background:var(--card);border:3px solid var(--ink);border-radius:18px;box-shadow:10px 10px 0 var(--ink);transform:rotate(2deg);overflow:hidden}
+.win header{display:flex;align-items:center;gap:8px;padding:10px 14px;background:var(--ink);color:var(--paper);font:700 14px var(--m)}
+.win header i{width:12px;height:12px;border-radius:50%;background:var(--red)}.win header i+i{background:var(--lime)}.win header i+i+i{background:var(--pink)}
+.win header span{margin-left:auto;opacity:.75;font-weight:400}
+.msgs{display:flex;flex-direction:column;gap:10px;padding:18px}
+.b{max-width:85%;padding:10px 14px;border-radius:18px;border:2px solid var(--ink);font-size:16px;line-height:1.35;animation:pop .45s cubic-bezier(.2,1.6,.5,1) both}
+.b.them{align-self:flex-start;background:#fff;border-bottom-left-radius:4px}
+.b.me{align-self:flex-end;background:var(--blue);color:#fff;border-bottom-right-radius:4px}
+.b.code{align-self:flex-end;background:var(--ink);color:var(--lime);font:14px/1.5 var(--m);border-bottom-right-radius:4px}
+.b:nth-child(2){animation-delay:.25s}.b:nth-child(3){animation-delay:.5s}.b:nth-child(4){animation-delay:.75s}.b:nth-child(5){animation-delay:1s}.b:nth-child(6){animation-delay:1.25s}
+.typing{align-self:flex-start;display:flex;gap:5px;padding:12px 14px;border:2px solid var(--ink);border-radius:18px;background:#fff}
+.typing i{width:8px;height:8px;border-radius:50%;background:var(--ink);animation:dot 1s infinite}.typing i+i{animation-delay:.15s}.typing i+i+i{animation-delay:.3s}
+@keyframes pop{from{opacity:0;transform:scale(.6) translateY(12px)}}
+@keyframes dot{50%{transform:translateY(-5px);opacity:.4}}
+.stk{position:absolute;z-index:4;display:grid;place-items:center;text-align:center;font:400 var(--d);text-transform:uppercase}
+.burst{width:150px;height:150px;background:var(--lime);border:0;clip-path:polygon(50% 0,61% 18%,82% 8%,80% 30%,100% 35%,86% 52%,100% 68%,79% 72%,82% 93%,61% 84%,50% 100%,39% 84%,18% 93%,21% 72%,0 68%,14% 52%,0 35%,20% 30%,18% 8%,39% 18%);font:400 24px/.95 var(--d);padding:30px;transform:rotate(-10deg)}
+.seal{width:120px;height:120px;border-radius:50%;background:var(--red);color:var(--paper);border:3px dashed var(--paper);outline:3px solid var(--red);font:400 17px/1 var(--d);padding:16px;transform:rotate(12deg)}
+.kite{position:absolute;z-index:1;pointer-events:none;animation:sway 6s ease-in-out infinite;transform-origin:50% 0}
+@keyframes sway{50%{transform:rotate(6deg) translateY(-8px)}}
+@media(max-width:860px){.hero-grid{grid-template-columns:minmax(0,1fr)}.win{transform:rotate(1deg)}.burst{width:120px;height:120px;font-size:19px;padding:24px}}
+</style>
+<header class="hero band" id="top">
+  <svg class="kite deco" style="left:44%;top:10px;width:90px" viewBox="0 0 100 220" aria-hidden="true"><path d="M50 0 92 50 50 112 8 50Z" fill="#FF3B1F"/><path d="M50 0 92 50 50 50Z" fill="#ff6a50"/><path d="M50 0V112M8 50H92" stroke="#111" stroke-width="2.5"/><path d="M50 112c-14 24 14 44 0 70s10 36 0 38" fill="none" stroke="#111" stroke-width="2"/><path d="M42 140l8 6 8-6-8-5zM42 178l8 6 8-6-8-5z" fill="#2F3BFF"/></svg>
+  <svg class="kite deco" style="right:3%;bottom:16px;width:70px;animation-delay:-2s" viewBox="0 0 100 220" aria-hidden="true"><path d="M50 0 92 50 50 112 8 50Z" fill="#2F3BFF"/><path d="M8 50 50 50 50 112Z" fill="#5560ff"/><path d="M50 0V112M8 50H92" stroke="#111" stroke-width="2.5"/><path d="M50 112c-14 24 14 44 0 70s10 36 0 38" fill="none" stroke="#111" stroke-width="2"/><path d="M42 150l8 6 8-6-8-5z" fill="#FF7AC6"/></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="role tilt">Python &amp; AI Builder</span>
+      <h1><span>Jay</span><span class="o">Patel</span></h1>
+      <p class="lede serif">AI-powered tools, backend systems and full-stack products. Made in Ahmedabad, shipped anywhere.</p>
+      <div class="cta"><a class="btn" href="#work">See the work</a><a class="btn alt" href="#contact">Hire me</a></div>
+    </div>
+    <div style="position:relative">
+      <div class="tape deco" style="top:-12px;left:30%;transform:rotate(-4deg)"></div>
+      <div class="win tilt" role="img" aria-label="A chat window introducing Jay">
+        <header><i></i><i></i><i></i>#hello-world<span>Discuss</span></header>
+        <div class="msgs">
+          <div class="b them">who are you?</div>
+          <div class="b me">Jay. I build with Python &amp; AI.</div>
+          <div class="b them">what do you ship?</div>
+          <div class="b me">LLM integrations, agents, Django apps, and Odoo Discuss &amp; Live Chat.</div>
+          <div class="b code">&gt;&gt;&gt; jay.status<br>'available: freelance + full-time'</div>
+          <div class="typing" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="stk burst deco" style="left:-40px;bottom:-50px">#24 Gujarat Univ.</div>
+      <div class="stk seal deco" style="right:-14px;top:-48px">Odoo 19 certified</div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<style>
+.about{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+.about-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+.about h2{color:var(--lime)}
+.big-q{font:italic 400 clamp(28px,4vw,52px)/1.08 var(--s);margin:0}
+.big-q mark{background:var(--lime);color:var(--ink);padding:0 .15em}
+.facts{display:grid;gap:14px}
+.fact{background:var(--paper);color:var(--ink);border:3px solid var(--ink);padding:16px 18px;box-shadow:6px 6px 0 var(--ink)}
+.fact:nth-child(1){transform:rotate(-2deg)}.fact:nth-child(2){transform:rotate(1.5deg);background:var(--pink)}.fact:nth-child(3){transform:rotate(-1deg);background:var(--lime)}
+.fact b{display:block;font:400 30px/1 var(--d);text-transform:uppercase}
+.dots{position:absolute;inset:auto -60px -60px auto;width:300px;height:300px;background:radial-gradient(#fff 26%,transparent 29%) 0 0/16px 16px;opacity:.25}
+@media(max-width:860px){.about-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about band" id="about">
+  <div class="dots deco"></div>
+  <div class="wrap">
+    <h2>About</h2>
+    <div class="about-grid">
+      <p class="big-q">I build AI-powered tools, backend systems and full-stack products: <mark>LLM integrations, agents and Django apps</mark>. I care most about backend architecture, performance and clean APIs.</p>
+      <div class="facts">
+        <div class="fact tilt"><b>Available</b>For freelance and full-time work</div>
+        <div class="fact tilt"><b>Ahmedabad, IN</b>Open to remote work, worldwide</div>
+        <div class="fact tilt"><b>Odoo R&amp;D</b>Discuss team, since Jan 2024</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER as a Discuss thread -->
+<style>
+.career{background:var(--paper)}
+.app{display:grid;grid-template-columns:220px minmax(0,1fr);border:3px solid var(--ink);border-radius:20px;overflow:hidden;background:var(--card);box-shadow:12px 12px 0 var(--red)}
+.side{background:var(--ink);color:var(--paper);padding:18px 14px;font-size:15px}
+.side p{margin:0 0 10px;font:700 13px var(--m);opacity:.6}
+.side a{display:block;padding:8px 10px;border-radius:8px;text-decoration:none}
+.side a.on{background:var(--blue)}
+.thread{display:flex;flex-direction:column}
+.thread>header{display:flex;align-items:center;gap:10px;padding:14px 20px;border-bottom:2px solid var(--ink);font:800 18px 'Archivo',sans-serif}
+.thread>header small{font-weight:400;color:var(--mut)}
+.feed{padding:12px 20px 4px}
+.day{display:flex;align-items:center;gap:12px;margin:14px 0;font:700 14px var(--m);color:var(--mut)}
+.day::before,.day::after{content:"";flex:1;border-top:2px dashed #bbb}
+.post{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:8px 0}
+.av{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font:400 18px var(--d);color:#fff;background:var(--red);border:2px solid var(--ink)}
+.av.org{background:var(--pink);color:var(--ink)}.av.sg{background:var(--lime);color:var(--ink)}
+.post h3{margin:0;font-size:16px}.post h3 small{font-weight:400;color:var(--mut);margin-left:6px}
+.post p{margin:4px 0 0;max-width:68ch}
+.rx{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.rx span{font:700 13px var(--m);padding:3px 10px;border:2px solid var(--ink);border-radius:999px;background:var(--paper)}
+.rx span.hot{background:var(--lime)}
+.composer{display:flex;gap:10px;margin:8px 20px 20px;padding:6px 6px 6px 16px;border:2px solid var(--ink);border-radius:999px;background:#fff}
+.composer input{flex:1;border:0;background:transparent;font:16px 'Archivo',sans-serif;min-height:44px;outline:0}
+.composer button{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--blue);color:#fff;font-weight:800;cursor:pointer}
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.side{display:none}.feed{padding-inline:14px}.composer{margin-inline:14px}}
+</style>
+<section class="career band" id="career">
+  <div class="wrap">
+    <h2>Career <span class="serif" style="font-size:.45em;text-transform:none;color:var(--red)">as a chat thread</span></h2>
+    <div class="app">
+      <aside class="side" aria-hidden="true"><p>CHANNELS</p><a class="on">#career</a><a>#projects</a><a>#learning</a><a>#random</a></aside>
+      <div class="thread">
+        <header># career <small>Jay Patel's work log</small></header>
+        <div class="feed">
+          <div class="day">Jan 2024 to today</div>
+          <div class="post"><div class="av org">O</div><div><h3>Odoo India <small>Software Developer · R&amp;D, Discuss team</small></h3>
+            <p>Full-stack work on <b>Discuss</b> and <b>Live Chat</b>, across web and mobile.</p></div></div>
+          <div class="post"><div class="av">JP</div><div><h3>Jay Patel <small>shipped</small></h3>
+            <p>Messaging features shipped, and live chat flows refined end to end.</p>
+            <div class="rx"><span class="hot">ship it</span><span>web</span><span>mobile</span></div></div></div>
+          <div class="post"><div class="av">JP</div><div><h3>Jay Patel <small>performance</small></h3>
+            <p>Made the backend faster with lazy loading and ORM query optimization.</p>
+            <div class="rx"><span class="hot">faster</span><span>postgres</span><span>orm</span></div></div></div>
+          <div class="post"><div class="av">JP</div><div><h3>Jay Patel <small>ai</small></h3>
+            <p>Contributed to Odoo's AI chat module.</p>
+            <div class="rx"><span class="hot">llm</span><span>chat</span></div></div></div>
+          <div class="post"><div class="av">JP</div><div><h3>Jay Patel <small>team</small></h3>
+            <p>Mentoring junior developers on the R&amp;D Discuss team.</p></div></div>
+          <div class="day">Jul to Dec 2023</div>
+          <div class="post"><div class="av sg">S</div><div><h3>SAGAR Foundation <small>Project Manager / Lead</small></h3>
+            <p>Led the backend architecture for a Django web application and guided the team through to delivery.</p>
+            <div class="rx"><span class="hot">django</span><span>lead</span></div></div></div>
+        </div>
+        <form class="composer" id="thread-form"><input id="thread-input" placeholder="Ask Jay-bot about this thread…" aria-label="Ask Jay-bot a question" autocomplete="off"><button type="submit">Send</button></form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<style>
+.work{background:var(--ink);color:var(--paper);position:relative;overflow:hidden}
+.work h2{color:var(--pink)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,36px);align-items:start}
+.card{position:relative;border:3px solid var(--paper);border-radius:6px;padding:22px;color:var(--ink);box-shadow:10px 10px 0 var(--paper)}
+.card:nth-child(1){background:var(--blue);color:#fff;transform:rotate(-1.5deg)}
+.card:nth-child(2){background:var(--red);color:#fff;transform:rotate(1.2deg);margin-top:36px}
+.card:nth-child(3){background:var(--lime);transform:rotate(-.8deg)}
+.card h3{font:400 clamp(34px,3.6vw,46px)/.95 var(--d);margin:0 0 .3em;text-transform:uppercase}
+.card p{margin:.4em 0}
+.tag{display:inline-block;font:700 13px var(--m);background:var(--ink);color:var(--paper);padding:4px 9px;border-radius:4px;margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chips span{font:700 13px var(--m);padding:3px 9px;border:2px solid currentColor;border-radius:999px}
+.scr{background:#0d0d12;color:#d8d8e0;border:2px solid var(--ink);border-radius:8px;font:13px/1.6 var(--m);padding:12px;margin:14px 0;overflow-x:auto}
+.scr .g{color:var(--lime)}.scr .r{color:#ff8a78}.scr .p{color:var(--pink)}.scr .y{color:#ffe066}
+.note{position:relative;background:#fff27a;color:var(--ink);font:italic 400 19px/1.2 var(--s);padding:12px 14px;box-shadow:3px 4px 0 rgba(0,0,0,.35);transform:rotate(2deg);margin:-6px 6px 10px 18px}
+.note b{font:700 12px var(--m);font-style:normal;display:block;margin-bottom:4px}
+.sample{font:12px var(--m);opacity:.8;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.links a,.links button{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid currentColor;border-radius:999px;font:800 15px 'Archivo',sans-serif;text-decoration:none;background:transparent;color:inherit;cursor:pointer}
+.links a:first-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.mtk{display:flex;gap:18px;white-space:nowrap;width:max-content;animation:tick 14s linear infinite}
+.mtk>span{flex:none}
+@media(max-width:980px){.cards{grid-template-columns:minmax(0,1fr)}.card:nth-child(2){margin-top:0}}
+</style>
+<section class="work band" id="work">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="cards">
+      <article class="card tilt">
+        <div class="tape deco" style="top:-14px;right:22px;transform:rotate(6deg)"></div>
+        <span class="tag">open source · PyPI</span>
+        <h3>RPlusView</h3>
+        <p>A terminal dashboard for GitHub pull requests: search, sorting, inbox panels, repo stats and Odoo task links, all without leaving the shell.</p>
+        <div class="scr" aria-label="Sample RPlusView screen">
+          <span class="p">RPlusView</span> ─ inbox ─ <span class="y">/ search</span><br>
+          <span class="g">●</span> review requested  <span class="y">4</span><br>
+          <span class="g">●</span> authored        <span class="y">7</span><br>
+          <span class="r">●</span> changes asked   <span class="y">1</span><br>
+          ─ sort: updated ↓ ─ task links: on
+        </div>
+        <p class="sample">Sample screen, not live data</p>
+        <div class="chips"><span>Python</span><span>Textual</span><span>GitHub GraphQL</span></div>
+        <div class="links"><a href="https://new-terminal-portfolio-psi.vercel.app/work/rplusview">Case study</a><button type="button" class="copy" data-copy="pip install rplusview">pip install rplusview</button></div>
+      </article>
+
+      <article class="card tilt">
+        <div class="tape deco" style="top:-14px;left:26px;transform:rotate(-5deg)"></div>
+        <span class="tag">freelance</span>
+        <h3>V7 Exchange</h3>
+        <p>A fantasy gaming platform with live market data, WebSocket updates and async settlement logic, running on AWS.</p>
+        <div class="scr" style="overflow:hidden" aria-label="Sample market ticker">
+          <div class="mtk"><span>MKT-A <span class="g">▲ 2.4%</span></span><span>MKT-B <span class="r">▼ 0.8%</span></span><span>MKT-C <span class="g">▲ 1.1%</span></span><span>MKT-D <span class="r">▼ 3.0%</span></span><span>MKT-A <span class="g">▲ 2.4%</span></span><span>MKT-B <span class="r">▼ 0.8%</span></span><span>MKT-C <span class="g">▲ 1.1%</span></span><span>MKT-D <span class="r">▼ 3.0%</span></span></div>
+          ws://live ── <span class="g">connected</span> · settlement queue <span class="y">idle</span>
+        </div>
+        <p class="sample">Sample ticker, not real market data</p>
+        <div class="chips"><span>Django REST</span><span>Redis</span><span>Celery</span><span>PostgreSQL</span><span>AWS</span></div>
+        <div class="links"><a href="https://new-terminal-portfolio-psi.vercel.app/work/v7-exchange-fantasy-gaming">Case study</a></div>
+      </article>
+
+      <article class="card tilt">
+        <span class="tag">open source · AI</span>
+        <h3>AI Code Review Agent</h3>
+        <p>Reviews GitHub pull requests with Gemini and leaves feedback where the code changed.</p>
+        <div class="scr" aria-label="Sample diff">
+          <span class="y">@@ views.py @@</span><br>
+          <span class="r">- for o in Order.objects.all():</span><br>
+          <span class="g">+ for o in Order.objects.select_related("user"):</span>
+        </div>
+        <div class="note"><b>gemini-review</b>Nice: this avoids an N+1 query on user.</div>
+        <p class="sample">Sample review comment</p>
+        <div class="chips"><span>Django DRF</span><span>React</span><span>PostgreSQL</span><span>Gemini</span><span>Render</span></div>
+        <div class="links"><a href="https://new-terminal-portfolio-psi.vercel.app/work/ai-code-review-agent">Case study</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- RECEIPTS -->
+<style>
+.receipts{background:var(--pink);position:relative;overflow:hidden}
+.r-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.medal{position:relative;display:grid;place-items:center;aspect-ratio:1;max-width:400px;margin-inline:auto;width:100%}
+.medal .disc{width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff3a8,#f5c400 45%,#c99400);border:4px solid var(--ink);box-shadow:10px 10px 0 var(--ink);display:grid;place-items:center;text-align:center;transform:rotate(-6deg)}
+.medal .disc b{display:block;font:400 clamp(84px,12vw,140px)/.85 var(--d)}
+.medal .disc span{font:800 16px/1.2 'Archivo',sans-serif;max-width:14ch;display:block}
+.ribbon{position:absolute;top:-6%;width:30%;height:34%;background:var(--blue);border:3px solid var(--ink);z-index:-1}
+.edu{display:grid;gap:16px}
+.id{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--card);border:3px solid var(--ink);border-radius:14px;padding:16px 18px;box-shadow:6px 6px 0 var(--ink)}
+.id:nth-child(odd){transform:rotate(-1deg)}.id:nth-child(even){transform:rotate(1deg)}
+.id .yr{font:400 20px/1 var(--d);background:var(--ink);color:var(--lime);padding:8px 10px;border-radius:8px;text-align:center}
+.id h3{margin:0;font-size:18px}.id p{margin:2px 0 0;color:var(--mut)}
+.id .gpa{font:400 34px/1 var(--d)}.id .gpa small{display:block;font:700 12px var(--m)}
+.patches{display:flex;flex-wrap:wrap;gap:18px;margin-top:28px}
+.patch{flex:1 1 180px;display:grid;place-items:center;text-align:center;min-height:120px;padding:16px;border-radius:24px;border:3px dashed var(--paper);outline:4px solid var(--ink);font:800 16px/1.25 'Archivo',sans-serif;color:#fff}
+.patch b{display:block;font:400 24px/1 var(--d);text-transform:uppercase;margin-bottom:6px}
+@media(max-width:860px){.r-grid{grid-template-columns:minmax(0,1fr)}.id{grid-template-columns:minmax(0,1fr) auto}.id .yr{grid-column:1/-1;justify-self:start}}
+</style>
+<section class="receipts band" id="receipts">
+  <div class="wrap">
+    <h2>Receipts</h2>
+    <div class="r-grid">
+      <div class="medal"><div class="ribbon" style="left:24%;transform:rotate(14deg)"></div><div class="ribbon" style="right:24%;background:var(--red);transform:rotate(-14deg)"></div>
+        <div class="disc tilt"><div><b>#24</b><span>rank across Gujarat University</span></div></div></div>
+      <div class="edu">
+        <div class="id tilt"><div class="yr">2022–24</div><div><h3>Master in Computer Applications</h3><p>LD College of Engineering</p></div><div class="gpa">8.4<small>CGPA</small></div></div>
+        <div class="id tilt"><div class="yr">2019–22</div><div><h3>Bachelor in Computer Applications</h3><p>Chimanbhai Patel Institute of Computer Applications</p></div><div class="gpa">8.3<small>CGPA</small></div></div>
+      </div>
+    </div>
+    <div class="patches" id="patches"></div>
+  </div>
+</section>
+
+<!-- STACK -->
+<style>
+.stack-s{background:var(--lime)}
+.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.grp h3{font:italic 400 30px/1 var(--s);margin:0 0 12px;border-bottom:3px solid var(--ink);padding-bottom:6px}
+.wall{display:flex;flex-wrap:wrap;gap:10px}
+.st{display:inline-block;padding:10px 16px;border:3px solid var(--ink);border-radius:999px;font:800 17px 'Archivo',sans-serif;background:var(--card);box-shadow:4px 4px 0 var(--ink);transition:transform .2s}
+.st:nth-child(3n+1){background:var(--blue);color:#fff;transform:rotate(-3deg)}
+.st:nth-child(3n+2){background:var(--pink);transform:rotate(2deg)}
+.st:nth-child(4n){background:var(--red);color:#fff;transform:rotate(-1deg)}
+.st:hover{transform:rotate(0) scale(1.08)}
+@media(max-width:980px){.groups{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.groups{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="stack-s band" id="stack">
+  <div class="wrap">
+    <h2>Stack</h2>
+    <div class="groups" id="groups"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<style>
+.contact{background:var(--red);color:var(--paper);position:relative;overflow:hidden}
+.contact h2{font-size:clamp(84px,17vw,230px);color:var(--paper);-webkit-text-stroke:3px var(--ink);text-shadow:8px 8px 0 var(--ink);margin-bottom:.15em}
+.c-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.c-lede{font:italic 400 clamp(26px,3.2vw,40px)/1.12 var(--s);margin:0 0 18px}
+.ways{display:grid;gap:14px}
+.way{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;padding:14px 18px;background:var(--paper);color:var(--ink);border:3px solid var(--ink);border-radius:22px 22px 22px 6px;text-decoration:none;box-shadow:6px 6px 0 var(--ink);transition:transform .15s}
+.way:nth-child(even){border-radius:22px 22px 6px 22px;background:var(--lime)}
+.way:hover{transform:translate(-3px,-3px)}
+.way .k{font:400 22px/1 var(--d);text-transform:uppercase;background:var(--ink);color:var(--paper);padding:8px 10px;border-radius:10px;min-width:96px;text-align:center}
+.way span{overflow-wrap:anywhere;font-weight:600}
+.copyrow{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+@media(max-width:860px){.c-grid{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--ink);color:var(--paper);padding:28px max(5vw,16px);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:15px}
+footer a{color:var(--lime)}
+</style>
+<section class="contact band" id="contact">
+  <svg class="kite deco" style="right:6%;top:30px;width:80px;animation-delay:-3s" viewBox="0 0 100 220" aria-hidden="true"><path d="M50 0 92 50 50 112 8 50Z" fill="#C6FF00"/><path d="M50 0 92 50 50 50Z" fill="#e0ff70"/><path d="M50 0V112M8 50H92" stroke="#111" stroke-width="2.5"/><path d="M50 112c-14 24 14 44 0 70s10 36 0 38" fill="none" stroke="#111" stroke-width="2"/><path d="M42 150l8 6 8-6-8-5z" fill="#2F3BFF"/></svg>
+  <div class="wrap">
+    <h2>Say hi.</h2>
+    <div class="c-grid">
+      <div>
+        <p class="c-lede">Building something with Python, AI or Odoo? I'm available for freelance projects and full-time roles, remote and worldwide.</p>
+        <div class="copyrow"><button class="btn alt copy" type="button" data-copy="jaypatel8915@gmail.com">Copy email</button><button class="btn" type="button" id="open-bot2">Ask Jay-bot</button></div>
+      </div>
+      <div class="ways">
+        <a class="way" href="mailto:jaypatel8915@gmail.com"><b class="k">Email</b><span>jaypatel8915@gmail.com</span></a>
+        <a class="way" href="https://wa.me/919662449192"><b class="k">WhatsApp</b><span>+91 96624 49192</span></a>
+        <a class="way" href="https://github.com/jayyypatel"><b class="k">GitHub</b><span>github.com/jayyypatel</span></a>
+        <a class="way" href="https://www.linkedin.com/in/jay-patel-41904824b/"><b class="k">LinkedIn</b><span>linkedin.com/in/jay-patel-41904824b</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><span>© 2026 Jay Patel. Cut, pasted and shipped from Ahmedabad.</span><span>Prefer a shell? <a href="https://new-terminal-portfolio-psi.vercel.app/">Open the terminal version</a></span></footer>
+
+<!-- JAY-BOT -->
+<style>
+#bot-fab{position:fixed;right:max(16px,2vw);bottom:max(16px,2vw);z-index:60;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 20px 0 8px;border:3px solid var(--ink);border-radius:999px 999px 999px 8px;background:var(--blue);color:#fff;font:800 16px 'Archivo',sans-serif;cursor:pointer;box-shadow:5px 5px 0 var(--ink)}
+#bot-fab .av{width:40px;height:40px;border-radius:50%;background:var(--lime);color:var(--ink);font-size:16px}
+#bot{position:fixed;right:max(16px,2vw);bottom:calc(max(16px,2vw) + 70px);z-index:61;width:min(380px,calc(100vw - 32px));height:min(540px,calc(100dvh - 120px));display:none;flex-direction:column;background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:10px 10px 0 var(--ink);overflow:hidden}
+#bot.open{display:flex}
+#bot header{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--ink);color:var(--paper)}
+#bot header b{display:block}#bot header small{opacity:.7;font-size:13px}
+#bot header button{margin-left:auto;width:44px;height:44px;border-radius:50%;border:2px solid var(--paper);background:transparent;color:var(--paper);font-size:20px;cursor:pointer}
+#bot-log{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:14px}
+#bot-log .b{max-width:90%}
+#bot-log .b a{color:inherit;font-weight:800}
+#bot-log .b.them a{color:var(--blue)}
+.sugs{display:flex;gap:8px;overflow-x:auto;padding:0 14px 10px;scrollbar-width:thin}
+.sugs button{flex:none;min-height:40px;padding:0 12px;border:2px solid var(--ink);border-radius:999px;background:var(--lime);font:700 14px 'Archivo',sans-serif;cursor:pointer}
+#bot form{display:flex;gap:8px;padding:10px;border-top:2px solid var(--ink)}
+#bot input{flex:1;min-height:44px;border:2px solid var(--ink);border-radius:999px;padding:0 14px;font:16px 'Archivo',sans-serif;background:#fff}
+#bot form button{min-height:44px;padding:0 16px;border-radius:999px;border:0;background:var(--red);color:#fff;font-weight:800;cursor:pointer}
+#bot .fine{font:12px var(--m);color:var(--mut);padding:0 14px 8px;margin:0}
+</style>
+<button id="bot-fab" aria-expanded="false" aria-controls="bot"><span class="av" style="display:grid;place-items:center;font-family:var(--d)">JP</span>Ask Jay-bot</button>
+<div id="bot" role="dialog" aria-label="Jay-bot chat">
+  <header><div><b>Jay-bot</b><small>Answers from Jay's portfolio</small></div><button id="bot-x" aria-label="Close chat">×</button></header>
+  <div id="bot-log" aria-live="polite"></div>
+  <p class="fine">Knows only what's on this page. For anything else, message Jay.</p>
+  <div class="sugs" id="sugs"></div>
+  <form id="bot-form"><input id="bot-input" placeholder="Ask about Jay…" aria-label="Your question" autocomplete="off"><button type="submit">Send</button></form>
+</div>
+
+<script>
+{
+const stack=[
+ ['Core',['Python','Django / REST','Odoo','OWL','React','PostgreSQL']],
+ ['AI',['LLM integrations','Gemini','AI agents']],
+ ['Backend',['Celery','Redis','WebSockets','AWS']],
+ ['Tools',['Git','Docker','Textual','JavaScript']]
+];
+document.getElementById('groups').innerHTML=stack.map(([g,items])=>`<div class="grp"><h3>${g}</h3><div class="wall">${items.map(i=>`<span class="st tilt">${i}</span>`).join('')}</div></div>`).join('');
+
+const certs=[['Odoo 19','Functional Certification','var(--blue)'],['ISRO','Remote Sensing &amp; Digital Image Processing','var(--red)'],['Microsoft Learn','AI Skills Challenge: Machine Learning','var(--ink)']];
+document.getElementById('patches').innerHTML=certs.map(([a,b,c],i)=>`<div class="patch tilt" style="background:${c};transform:rotate(${[-3,2,-1][i]}deg)"><div><b>${a}</b>${b}</div></div>`).join('');
+
+/* calm mode */
+const root=document.documentElement,calm=document.getElementById('calm');
+const setCalm=on=>{root.classList.toggle('calm',on);calm.setAttribute('aria-pressed',on);try{localStorage.setItem('jp-calm',on?'1':'0')}catch(e){}};
+try{if(localStorage.getItem('jp-calm')==='1')setCalm(true)}catch(e){}
+calm.addEventListener('click',()=>setCalm(!root.classList.contains('calm')));
+
+/* copy buttons */
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
+  const t=b.textContent;
+  const done=ok=>{b.textContent=ok?'Copied':b.dataset.copy;setTimeout(()=>b.textContent=t,1600)};
+  try{navigator.clipboard.writeText(b.dataset.copy).then(()=>done(true),()=>done(false))}catch(e){done(false)}
+}));
+
+/* Jay-bot */
+const hire=' <a href="https://wa.me/919662449192">WhatsApp</a> · <a href="mailto:jaypatel8915@gmail.com">jaypatel8915@gmail.com</a> · <a href="https://www.linkedin.com/in/jay-patel-41904824b/">LinkedIn</a>';
+const intents=[
+ {k:['hi','hello','hey','yo','namaste'],a:"Hey! I'm Jay-bot. Ask me about Jay's work at Odoo, his projects, his stack, or how to hire him."},
+ {k:['odoo','discuss','live chat','livechat','job','current','company','work','experience','career','role'],a:"Jay has been a Software Developer at <b>Odoo India</b> since Jan 2024, on the R&amp;D Discuss team. He does full-stack work on Discuss and Live Chat (web and mobile), ships messaging features, sped up the backend with lazy loading and ORM query optimization, contributed to Odoo's AI chat module, and mentors juniors. Before that he led backend architecture for a Django app at SAGAR Foundation (Jul to Dec 2023)."},
+ {k:['project','built','build','rplusview','v7','exchange','review agent','portfolio','open source','github'],a:"Three highlights: <b>RPlusView</b>, a terminal PR dashboard for GitHub (Textual + GraphQL, on PyPI as <code>rplusview</code>); <b>V7 Exchange</b>, a freelance fantasy gaming platform with live market data, WebSockets and async settlement on AWS; and the <b>AI Code Review Agent</b>, which reviews GitHub PRs with Gemini. <a href=\"#work\">See the cards</a>."},
+ {k:['ai','llm','agent','gemini','ml','machine learning','genai'],a:"On the AI side Jay builds LLM integrations and agents. He contributed to Odoo's AI chat module and built an open-source AI Code Review Agent on Gemini. He also completed the Microsoft Learn AI Skills Challenge (Machine Learning)."},
+ {k:['stack','tech','skill','python','django','language','tool','framework','backend','react','celery','redis','docker'],a:"Core: Python, Django/REST, Odoo, OWL, React, PostgreSQL. AI: LLM integrations, Gemini, agents. Backend: Celery, Redis, WebSockets, AWS. Tools: Git, Docker, Textual, JavaScript."},
+ {k:['hire','available','availability','freelance','full time','full-time','contact','email','whatsapp','reach','rate','job offer','interview'],a:"Yes, Jay is available for freelance and full-time work, remote and worldwide. Reach him at:"+hire},
+ {k:['education','degree','college','university','mca','bca','study','cgpa','rank','gujarat'],a:"MCA from LD College of Engineering (2022 to 2024, 8.4 CGPA) and BCA from Chimanbhai Patel Institute of Computer Applications (2019 to 2022, 8.3 CGPA). He also ranked 24th across Gujarat University."},
+ {k:['cert','certificate','certification','isro','microsoft'],a:"Certifications: Odoo 19 Functional Certification, Remote Sensing and Digital Image Processing (ISRO), and the Microsoft Learn AI Skills Challenge (Machine Learning)."},
+ {k:['where','location','based','ahmedabad','india','remote','timezone','city'],a:"Jay is based in Ahmedabad, India, and open to remote work worldwide."}
+];
+const fallback="I only know what's on this page, so I'm not sure about that one. Ask Jay directly:"+hire;
+const answer=q=>{
+  const s=' '+q.toLowerCase().replace(/[^a-z0-9+#\- ]/g,' ').replace(/\s+/g,' ')+' ';
+  let best=null,score=0;
+  for(const it of intents){const n=it.k.filter(k=>s.includes(' '+k)).length;if(n>score){score=n;best=it}}
+  return best?best.a:fallback;
+};
+const bot=document.getElementById('bot'),fab=document.getElementById('bot-fab'),log=document.getElementById('bot-log'),inp=document.getElementById('bot-input');
+const add=(cls,html,isText)=>{const d=document.createElement('div');d.className='b '+cls;if(isText)d.textContent=html;else d.innerHTML=html;log.appendChild(d);log.scrollTop=log.scrollHeight;return d};
+let greeted=false;
+const open=()=>{bot.classList.add('open');fab.setAttribute('aria-expanded','true');if(!greeted){greeted=true;add('them',intents[0].a)}inp.focus()};
+const close=()=>{bot.classList.remove('open');fab.setAttribute('aria-expanded','false');fab.focus()};
+const ask=q=>{q=q.trim();if(!q)return;open();add('me',q,true);
+  const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';log.appendChild(t);log.scrollTop=log.scrollHeight;
+  setTimeout(()=>{t.remove();add('them',answer(q))},550)};
+fab.addEventListener('click',()=>bot.classList.contains('open')?close():open());
+document.getElementById('bot-x').addEventListener('click',close);
+document.getElementById('open-bot2').addEventListener('click',open);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&bot.classList.contains('open'))close()});
+document.getElementById('bot-form').addEventListener('submit',e=>{e.preventDefault();ask(inp.value);inp.value=''});
+const ti=document.getElementById('thread-input');
+document.getElementById('thread-form').addEventListener('submit',e=>{e.preventDefault();ask(ti.value);ti.value=''});
+const sugs=['What does Jay do at Odoo?','Show me projects','Tech stack?','AI experience?','Is Jay available?','Education'];
+const sg=document.getElementById('sugs');
+sg.innerHTML=sugs.map(s=>`<button type="button">${s}</button>`).join('');
+sg.addEventListener('click',e=>{if(e.target.tagName==='BUTTON')ask(e.target.textContent)});
+}
+</script>
+</body>
+</html>
