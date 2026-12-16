@@ -175,7 +175,7 @@ nav.top .links a{padding:10px;font-size:14px}
 .thread{display:flex;flex-direction:column}
 .thread>header{display:flex;align-items:center;gap:10px;padding:14px 20px;border-bottom:2px solid var(--ink);font:800 18px 'Archivo',sans-serif}
 .thread>header small{font-weight:400;color:var(--mut)}
-.feed{padding:12px 20px 4px}
+.feed{padding:12px 20px 16px}
 .day{display:flex;align-items:center;gap:12px;margin:14px 0;font:700 14px var(--m);color:var(--mut)}
 .day::before,.day::after{content:"";flex:1;border-top:2px dashed #bbb}
 .post{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:8px 0}
@@ -186,11 +186,7 @@ nav.top .links a{padding:10px;font-size:14px}
 .rx{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .rx span{font:700 13px var(--m);padding:3px 10px;border:2px solid var(--ink);border-radius:999px;background:var(--paper)}
 .rx span.hot{background:var(--lime)}
-.composer{display:flex;gap:10px;margin:8px 20px 20px;padding:6px 6px 6px 16px;border:2px solid var(--ink);border-radius:999px;background:#fff}
-.composer input{flex:1;border:0;background:transparent;font:16px 'Archivo',sans-serif;min-height:44px;outline:0}
-.composer button{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--blue);color:#fff;font-weight:800;cursor:pointer}
-@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.side{display:none}.feed{padding-inline:14px}.composer{margin-inline:14px}}
-</style>
+@media(max-width:760px){.app{grid-template-columns:minmax(0,1fr)}.side{display:none}.feed{padding-inline:14px}</style>
 <section class="career band" id="career">
   <div class="wrap">
     <h2>Career <span class="serif" style="font-size:.45em;text-transform:none;color:var(--red)">as a chat thread</span></h2>
@@ -218,7 +214,6 @@ nav.top .links a{padding:10px;font-size:14px}
             <p>Led the backend architecture for a Django web application and guided the team through to delivery.</p>
             <div class="rx"><span class="hot">django</span><span>lead</span></div></div></div>
         </div>
-        <form class="composer" id="thread-form"><input id="thread-input" placeholder="Ask Jay-bot about this thread…" aria-label="Ask Jay-bot a question" autocomplete="off"><button type="submit">Send</button></form>
       </div>
     </div>
   </div>
@@ -242,7 +237,6 @@ nav.top .links a{padding:10px;font-size:14px}
 .scr .g{color:var(--lime)}.scr .r{color:#ff8a78}.scr .p{color:var(--pink)}.scr .y{color:#ffe066}
 .note{position:relative;background:#fff27a;color:var(--ink);font:italic 400 19px/1.2 var(--s);padding:12px 14px;box-shadow:3px 4px 0 rgba(0,0,0,.35);transform:rotate(2deg);margin:-6px 6px 10px 18px}
 .note b{font:700 12px var(--m);font-style:normal;display:block;margin-bottom:4px}
-.sample{font:12px var(--m);opacity:.8;margin:0}
 .card-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .card-links a,.card-links button{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid currentColor;border-radius:999px;font:800 15px 'Archivo',sans-serif;text-decoration:none;background:transparent;color:inherit;cursor:pointer}
 .card-links a:first-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
@@ -266,7 +260,6 @@ nav.top .links a{padding:10px;font-size:14px}
           <span class="r">●</span> changes asked   <span class="y">1</span><br>
           ─ sort: updated ↓ ─ task links: on
         </div>
-        <p class="sample">Sample screen, not live data</p>
         <div class="chips"><span>Python</span><span>Textual</span><span>GitHub GraphQL</span></div>
         <div class="card-links"><a href="https://new-terminal-portfolio-psi.vercel.app/work/rplusview">Case study</a><button type="button" class="copy" data-copy="pip install rplusview">pip install rplusview</button></div>
       </article>
@@ -280,7 +273,6 @@ nav.top .links a{padding:10px;font-size:14px}
           <div class="mtk"><span>MKT-A <span class="g">▲ 2.4%</span></span><span>MKT-B <span class="r">▼ 0.8%</span></span><span>MKT-C <span class="g">▲ 1.1%</span></span><span>MKT-D <span class="r">▼ 3.0%</span></span><span>MKT-A <span class="g">▲ 2.4%</span></span><span>MKT-B <span class="r">▼ 0.8%</span></span><span>MKT-C <span class="g">▲ 1.1%</span></span><span>MKT-D <span class="r">▼ 3.0%</span></span></div>
           ws://live ── <span class="g">connected</span> · settlement queue <span class="y">idle</span>
         </div>
-        <p class="sample">Sample ticker, not real market data</p>
         <div class="chips"><span>Django REST</span><span>Redis</span><span>Celery</span><span>PostgreSQL</span><span>AWS</span></div>
         <div class="card-links"><a href="https://new-terminal-portfolio-psi.vercel.app/work/v7-exchange-fantasy-gaming">Case study</a></div>
       </article>
@@ -295,7 +287,6 @@ nav.top .links a{padding:10px;font-size:14px}
           <span class="g">+ for o in Order.objects.select_related("user"):</span>
         </div>
         <div class="note"><b>gemini-review</b>Nice: this avoids an N+1 query on user.</div>
-        <p class="sample">Sample review comment</p>
         <div class="chips"><span>Django DRF</span><span>React</span><span>PostgreSQL</span><span>Gemini</span><span>Render</span></div>
         <div class="card-links"><a href="https://new-terminal-portfolio-psi.vercel.app/work/ai-code-review-agent">Case study</a></div>
       </article>
@@ -383,7 +374,7 @@ footer a{color:var(--lime)}
     <div class="c-grid">
       <div>
         <p class="c-lede">Building something with Python, AI or Odoo? I'm available for freelance projects and full-time roles, remote and worldwide.</p>
-        <div class="copyrow"><button class="btn alt copy" type="button" data-copy="jaypatel8915@gmail.com">Copy email</button><button class="btn" type="button" id="open-bot2">Ask Jay-bot</button></div>
+        <div class="copyrow"><button class="btn alt copy" type="button" data-copy="jaypatel8915@gmail.com">Copy email</button></div>
       </div>
       <div class="ways">
         <a class="way" href="mailto:jaypatel8915@gmail.com"><b class="k">Email</b><span>jaypatel8915@gmail.com</span></a>
@@ -396,42 +387,13 @@ footer a{color:var(--lime)}
 </section>
 <footer><span>© 2026 Jay Patel. Cut, pasted and shipped from Ahmedabad.</span><span>Prefer a shell? <a href="https://new-terminal-portfolio-psi.vercel.app/">Open the terminal version</a></span></footer>
 
-<!-- JAY-BOT -->
-<style>
-#bot-fab{position:fixed;right:max(16px,2vw);bottom:max(16px,2vw);z-index:60;display:flex;align-items:center;gap:10px;min-height:56px;padding:0 20px 0 8px;border:3px solid var(--ink);border-radius:999px 999px 999px 8px;background:var(--blue);color:#fff;font:800 16px 'Archivo',sans-serif;cursor:pointer;box-shadow:5px 5px 0 var(--ink)}
-#bot-fab .av{width:40px;height:40px;border-radius:50%;background:var(--lime);color:var(--ink);font-size:16px}
-#bot{position:fixed;right:max(16px,2vw);bottom:calc(max(16px,2vw) + 70px);z-index:61;width:min(380px,calc(100vw - 32px));height:min(540px,calc(100dvh - 120px));display:none;flex-direction:column;background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:10px 10px 0 var(--ink);overflow:hidden}
-#bot.open{display:flex}
-#bot header{display:flex;align-items:center;gap:10px;padding:12px 14px;background:var(--ink);color:var(--paper)}
-#bot header b{display:block}#bot header small{opacity:.7;font-size:13px}
-#bot header button{margin-left:auto;width:44px;height:44px;border-radius:50%;border:2px solid var(--paper);background:transparent;color:var(--paper);font-size:20px;cursor:pointer}
-#bot-log{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:14px}
-#bot-log .b{max-width:90%}
-#bot-log .b a{color:inherit;font-weight:800}
-#bot-log .b.them a{color:var(--blue)}
-.sugs{display:flex;gap:8px;overflow-x:auto;padding:0 14px 10px;scrollbar-width:thin}
-.sugs button{flex:none;min-height:40px;padding:0 12px;border:2px solid var(--ink);border-radius:999px;background:var(--lime);font:700 14px 'Archivo',sans-serif;cursor:pointer}
-#bot form{display:flex;gap:8px;padding:10px;border-top:2px solid var(--ink)}
-#bot input{flex:1;min-height:44px;border:2px solid var(--ink);border-radius:999px;padding:0 14px;font:16px 'Archivo',sans-serif;background:#fff}
-#bot form button{min-height:44px;padding:0 16px;border-radius:999px;border:0;background:var(--red);color:#fff;font-weight:800;cursor:pointer}
-#bot .fine{font:12px var(--m);color:var(--mut);padding:0 14px 8px;margin:0}
-</style>
-<button id="bot-fab" aria-expanded="false" aria-controls="bot"><span class="av" style="display:grid;place-items:center;font-family:var(--d)">JP</span>Ask Jay-bot</button>
-<div id="bot" role="dialog" aria-label="Jay-bot chat">
-  <header><div><b>Jay-bot</b><small>Answers from Jay's portfolio</small></div><button id="bot-x" aria-label="Close chat">×</button></header>
-  <div id="bot-log" aria-live="polite"></div>
-  <p class="fine">Knows only what's on this page. For anything else, message Jay.</p>
-  <div class="sugs" id="sugs"></div>
-  <form id="bot-form"><input id="bot-input" placeholder="Ask about Jay…" aria-label="Your question" autocomplete="off"><button type="submit">Send</button></form>
-</div>
-
 <script>
 {
 const stack=[
- ['Core',['Python','Django / REST','Odoo','OWL','React','PostgreSQL']],
- ['AI',['LLM integrations','Gemini','AI agents']],
+ ['Core',['Python','Django / REST','Odoo','OWL','React','PostgreSQL','JavaScript']],
+ ['AI',['LLM integrations','RAG','AI agents','Claude Code','Claude plugins','MCP','Gemini']],
  ['Backend',['Celery','Redis','WebSockets','AWS']],
- ['Tools',['Git','Docker','Textual','JavaScript']]
+ ['Tools',['Git','Docker']]
 ];
 document.getElementById('groups').innerHTML=stack.map(([g,items])=>`<div class="grp"><h3>${g}</h3><div class="wall">${items.map(i=>`<span class="st tilt">${i}</span>`).join('')}</div></div>`).join('');
 
@@ -451,45 +413,6 @@ document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',()=>{
   try{navigator.clipboard.writeText(b.dataset.copy).then(()=>done(true),()=>done(false))}catch(e){done(false)}
 }));
 
-/* Jay-bot */
-const hire=' <a href="https://wa.me/919662449192">WhatsApp</a> · <a href="mailto:jaypatel8915@gmail.com">jaypatel8915@gmail.com</a> · <a href="https://www.linkedin.com/in/jay-patel-41904824b/">LinkedIn</a>';
-const intents=[
- {k:['hi','hello','hey','yo','namaste'],a:"Hey! I'm Jay-bot. Ask me about Jay's work at Odoo, his projects, his stack, or how to hire him."},
- {k:['odoo','discuss','live chat','livechat','job','current','company','work','experience','career','role'],a:"Jay has been a Software Developer at <b>Odoo India</b> since Jan 2024, on the R&amp;D Discuss team. He does full-stack work on Discuss and Live Chat (web and mobile), ships messaging features, sped up the backend with lazy loading and ORM query optimization, contributed to Odoo's AI chat module, and mentors juniors. Before that he led backend architecture for a Django app at SAGAR Foundation (Jul to Dec 2023)."},
- {k:['project','built','build','rplusview','v7','exchange','review agent','portfolio','open source','github'],a:"Three highlights: <b>RPlusView</b>, a terminal PR dashboard for GitHub (Textual + GraphQL, on PyPI as <code>rplusview</code>); <b>V7 Exchange</b>, a freelance fantasy gaming platform with live market data, WebSockets and async settlement on AWS; and the <b>AI Code Review Agent</b>, which reviews GitHub PRs with Gemini. <a href=\"#work\">See the cards</a>."},
- {k:['ai','llm','agent','gemini','ml','machine learning','genai'],a:"On the AI side Jay builds LLM integrations and agents. He contributed to Odoo's AI chat module and built an open-source AI Code Review Agent on Gemini. He also completed the Microsoft Learn AI Skills Challenge (Machine Learning)."},
- {k:['stack','tech','skill','python','django','language','tool','framework','backend','react','celery','redis','docker'],a:"Core: Python, Django/REST, Odoo, OWL, React, PostgreSQL. AI: LLM integrations, Gemini, agents. Backend: Celery, Redis, WebSockets, AWS. Tools: Git, Docker, Textual, JavaScript."},
- {k:['hire','available','availability','freelance','full time','full-time','contact','email','whatsapp','reach','rate','job offer','interview'],a:"Yes, Jay is available for freelance and full-time work, remote and worldwide. Reach him at:"+hire},
- {k:['education','degree','college','university','mca','bca','study','cgpa','rank','gujarat'],a:"MCA from LD College of Engineering (2022 to 2024, 8.4 CGPA) and BCA from Chimanbhai Patel Institute of Computer Applications (2019 to 2022, 8.3 CGPA). He also ranked 24th across Gujarat University."},
- {k:['cert','certificate','certification','isro','microsoft'],a:"Certifications: Odoo 19 Functional Certification, Remote Sensing and Digital Image Processing (ISRO), and the Microsoft Learn AI Skills Challenge (Machine Learning)."},
- {k:['where','location','based','ahmedabad','india','remote','timezone','city'],a:"Jay is based in Ahmedabad, India, and open to remote work worldwide."}
-];
-const fallback="I only know what's on this page, so I'm not sure about that one. Ask Jay directly:"+hire;
-const answer=q=>{
-  const s=' '+q.toLowerCase().replace(/[^a-z0-9+#\- ]/g,' ').replace(/\s+/g,' ')+' ';
-  let best=null,score=0;
-  for(const it of intents){const n=it.k.filter(k=>s.includes(' '+k)).length;if(n>score){score=n;best=it}}
-  return best?best.a:fallback;
-};
-const bot=document.getElementById('bot'),fab=document.getElementById('bot-fab'),log=document.getElementById('bot-log'),inp=document.getElementById('bot-input');
-const add=(cls,html,isText)=>{const d=document.createElement('div');d.className='b '+cls;if(isText)d.textContent=html;else d.innerHTML=html;log.appendChild(d);log.scrollTop=log.scrollHeight;return d};
-let greeted=false;
-const open=()=>{bot.classList.add('open');fab.setAttribute('aria-expanded','true');if(!greeted){greeted=true;add('them',intents[0].a)}inp.focus()};
-const close=()=>{bot.classList.remove('open');fab.setAttribute('aria-expanded','false');fab.focus()};
-const ask=q=>{q=q.trim();if(!q)return;open();add('me',q,true);
-  const t=document.createElement('div');t.className='typing';t.innerHTML='<i></i><i></i><i></i>';log.appendChild(t);log.scrollTop=log.scrollHeight;
-  setTimeout(()=>{t.remove();add('them',answer(q))},550)};
-fab.addEventListener('click',()=>bot.classList.contains('open')?close():open());
-document.getElementById('bot-x').addEventListener('click',close);
-document.getElementById('open-bot2').addEventListener('click',open);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&bot.classList.contains('open'))close()});
-document.getElementById('bot-form').addEventListener('submit',e=>{e.preventDefault();ask(inp.value);inp.value=''});
-const ti=document.getElementById('thread-input');
-document.getElementById('thread-form').addEventListener('submit',e=>{e.preventDefault();ask(ti.value);ti.value=''});
-const sugs=['What does Jay do at Odoo?','Show me projects','Tech stack?','AI experience?','Is Jay available?','Education'];
-const sg=document.getElementById('sugs');
-sg.innerHTML=sugs.map(s=>`<button type="button">${s}</button>`).join('');
-sg.addEventListener('click',e=>{if(e.target.tagName==='BUTTON')ask(e.target.textContent)});
 }
 </script>
 </body>
